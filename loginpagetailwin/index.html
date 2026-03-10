@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://kit.fontawesome.com/3250be0ae8.js" crossorigin="anonymous"></script>
+  </head>
+  <body class=" flex w-full h-full overflow-hidden ">
+    <div class="bg-(--background-color) h-dvh flex-3 ml-[100px]">
+        <img src="./img/a45d0b1848f8c1c73f8c4a47a4f44c52d8eeeaa1.png" alt="  image d une femme" class="w-4/5 h-4/5  mt-20 ml-30">
+    </div>
+    <div class=" bg-(--background-color)  h-dvh flex-2 flex flex-col mr-[150px] mt-[50px]">
+        <div class="bg-(--background-color) max-w-full flex-1 ">
+            <h1 class="font-[var(--font-family)] text-[60px] font-bold mb-10">Connexion a Blue Ocean</h1>
+            <form action="POST">
+                <label for="email" class="font-[var(--font-family)] text-[20px] font-bold">Email</label>
+                <div class=" flex items-center h-[74px] w-[800px] bg-(--background-color) rounded-[20px] gap-10 border-1 border-(--icon-color) mt-[15px] mb-[20px] ">
+                    <i class="fa-regular fa-envelope fa-2xl ml-5" style="color: #9e9e9f;"></i>
+                    <input type="email" id="email"  class="font-[var(--font-family)]  h-[40px] w-[440px] bg-(--background-color) text-[20px] outline-0 " placeholder="abc@example.com">
+                </div>
+                <label for="pass" class="font-[var(--font-family)] text-[20px] font-bold">Mot de passe</label>
+                <div class="flex items-center  h-[74px] w-[800px]  bg-(--background-color) border-1 border-(--icon-color) rounded-[20px] gap-10 mt-[15px] mb-[20px]"> 
+                    <i class="fa-solid fa-lock fa-xl  ml-5" style="color: #979797;"></i>
+                    <input type="password" id="pass" placeholder="******" class="font-[var(--font-family)] h-[40px] w-[440px] bg-(--background-color) text-[20px]bg-(--background-color) text-[20px] outline-0">
+                </div>
+                <div class="flex flex-col gap-[50px]">
+                <a href="#"  class="ml-[600px] text-[20px] font-[var(--font-family)] text-(--primary-color) underline">Mot de passe oublié? </a>
+
+                <a href="#" class="font-[var(--font-family)] text-(--background-color) text-[20px] ml-[50px]"><button class="h-[70px] w-[270px] bg-(--primary-color) rounded-[20px] ml-[220px]">Connexion</button></a>
+                </div>
+            </form>
+        </div>
+        <div class="w-full flex items-center mt-[50px] bg-(--background-color)">
+            <hr class=" flex-1 border-0 h-[1px] bg-(--icon-color)">
+              <span class="mt-0 mb-0 mr-[20px] ml-[20px] text-(--font-family) font-bold text-[20px]">ou avec</span> 
+            <hr class=" flex-1 border-0 h-[1px] bg-(--icon-color)">
+        </div>
+        <a href="#">
+        <div class=" bg-(--background-color) max-w-full flex-1 flex  items-center  justify-center gap-[200px] mb-[80px]">
+          <div class="h-[106px] w-[103px] rounded-[200px] bg-(--color) border-(--icon-color) border-[1px] flex justify-center items-center">
+            <img src="./img/1.png" alt="google" class="h-[58px] w-[58px]">
+          </div>
+          </a>
+          <a href="#">
+          <div class="h-[106px] w-[103px] rounded-[200px] bg-(--color) border-(--icon-color) border-[1px] flex justify-center items-center">
+            <img src="./img/2.png" alt="google" class="h-[58px] w-[58px]">
+          </div>
+          </a>
+          <a href="#">
+          <div class="h-[106px] w-[103px] rounded-[200px] bg-(--color) border-(--icon-color) border-[1px] flex justify-center items-center">
+            <img src="./img/3.png" alt="google" class="h-[58px] w-[58px]">
+          </div>
+          </a>  
+        </div>
+
+    </div>
+  </body>
+</html>
